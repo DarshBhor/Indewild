@@ -1,0 +1,8 @@
+Transaction_date,product_id,quantity,amount,extra_column
+14-04-2026,SKU123,5,2500,abc
+14-04-2026,SKU456,2,1000,xyz
+14-04-2026,SKU123,,2500,def
+15-04-2026,SKU789,3,1500,ghi
+15-04-2026,SKU456,invalid,2000,jkl
+15-04-2026,,4,1800,mno
+15-04-2026,SKU123,6,3000,pqr

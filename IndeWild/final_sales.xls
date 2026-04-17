@@ -1,0 +1,6 @@
+date,sku,data_source,total_units,total_rev
+2026-04-14,SKU123,Data_inde.csv,5.0,5000
+2026-04-14,SKU456,Data_inde.csv,2.0,1000
+2026-04-15,SKU123,Data_inde.csv,6.0,3000
+2026-04-15,SKU456,Data_inde.csv,0.0,2000
+2026-04-15,SKU789,Data_inde.csv,3.0,1500
